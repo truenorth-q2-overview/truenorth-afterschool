@@ -320,6 +320,13 @@
     .btn-submit:hover { background: var(--orange-dark); }
 
     /* FOOTER */
+    .contact-section { background: #152230; padding: 80px 0; }
+    .contact-card { text-align: center; }
+    .contact-items { max-width: 420px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px; }
+    .contact-row { display: flex; align-items: center; gap: 16px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.08); border-radius: 12px; padding: 16px 20px; color: rgba(255,255,255,.85); font-size: 1rem; }
+    .contact-icon { font-size: 1.3rem; width: 36px; text-align: center; flex-shrink: 0; }
+    .contact-row a { text-decoration: none; }
+    .contact-row a:hover { text-decoration: underline; }
     .footer { background: #0f1a24; color: rgba(255,255,255,0.5); padding: 40px 0; }
     .footer-inner {
       display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;
@@ -381,7 +388,7 @@
         <a href="#academic">Academic</a>
         <a href="#sports">Sports</a>
         <a href="#schedule">Schedule</a>
-        <a href="#contact" class="nav-cta">Contact Us</a>
+        <a href="#contact">Contact</a>
       </div>
       <button class="nav-toggle" id="navToggle" aria-label="Menu">
         <span></span><span></span><span></span>
@@ -399,12 +406,13 @@
         </div>
         <h1>Afterschool Program <span class="highlight">2026</span></h1>
         <p>More than just an extension of the school day — a place where students explore their passions, develop new skills, and connect with peers in a fun and supportive environment.</p>
+        <p style="margin-top:0.8rem; font-size:1rem; color:var(--teal-dark); font-weight:500;">To enroll your child, please contact each instructor directly using the phone number listed on their activity card.</p>
         <div class="hero-buttons">
           <a href="#programs" class="btn btn-primary">
             Explore Activities
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
-          <a href="#contact" class="btn btn-outline">Get in Touch</a>
+          <a href="#schedule" class="btn btn-outline">View Schedule</a>
         </div>
       </div>
       <div class="hero-mosaic">
@@ -459,49 +467,56 @@
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F483;</div>
           <h4>Urban Dance</h4>
-          <p class="instructor">Nicole Carvajal</p>
+          <p class="instructor">Alex Lexks Salazar &bull; <a href="tel:+50671100608" style="color:var(--orange);">7110.0608</a></p>
           <p>Express yourself through contemporary urban dance styles in an energetic, fun environment.</p>
           <span class="day-badge">Monday</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1FA70;</div>
           <h4>Danza Aerea</h4>
-          <p class="instructor">Nicole Carvajal</p>
+          <p class="instructor">Nicole Carvajal &bull; <a href="tel:+50687829715" style="color:var(--orange);">8782.9715</a></p>
           <p>Discover the magic of aerial dance — combining strength, flexibility, and artistic expression on aerial silks.</p>
           <span class="day-badge">Tue &bull; Wed &bull; Thu</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x2764;&#xFE0F;</div>
           <h4>Handmade Wonders</h4>
-          <p class="instructor">Katherine Alfaro</p>
+          <p class="instructor">Katherine Alfaro &bull; <a href="tel:+50687710787" style="color:var(--orange);">8771.0787</a></p>
           <p>Practice fine motor skills and creativity by making handmade items for the home — ornaments, crafts, and more.</p>
           <span class="day-badge">Wednesday</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F3FA;</div>
           <h4>Little Potters</h4>
-          <p class="instructor">Hillary Castillo</p>
+          <p class="instructor">Hillary Castillo &bull; <a href="tel:+50684444832" style="color:var(--orange);">8444.4832</a></p>
           <p>Sculpt, mold, and create with clay in a hands-on pottery workshop for young artists.</p>
           <span class="day-badge">Wednesday</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F48D;</div>
           <h4>Jewelry &amp; Sensory Lab</h4>
-          <p class="instructor">Genesis Alvarado</p>
+          <p class="instructor">Genesis Alvarado &bull; <a href="tel:+50671966167" style="color:var(--orange);">7196.6167</a></p>
           <p>Awaken creativity through personalized jewelry making and sensory exploration with unique materials and textures.</p>
           <span class="day-badge">Thursday</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F9F5;</div>
           <h4>Costuritas</h4>
-          <p class="instructor">Viviana Magaña</p>
+          <p class="instructor">Viviana Magaña &bull; <a href="tel:+50683149051" style="color:var(--orange);">8314.9051</a></p>
           <p>Sewing with love — learn basic stitching, embroidery, and textile crafts in a nurturing creative space.</p>
           <span class="day-badge">Monday</span>
         </div>
         <div class="activity-card fade-up">
+          <div class="card-icon">&#x1F9F6;</div>
+          <h4>Club de Punto de Cruz</h4>
+          <p class="instructor">Ana Laura &bull; <a href="tel:+50686405757" style="color:var(--orange);">8640.5757</a></p>
+          <p>A creative space where children learn cross-stitch, colorful designs, concentration, and fine motor skills through playful needlework. Kinder &amp; Prep only.</p>
+          <span class="day-badge">Wednesday</span>
+        </div>
+        <div class="activity-card fade-up">
           <div class="card-icon">&#x1FA70;</div>
           <h4>Expresion Corporal &amp; Ballet</h4>
-          <p class="instructor">Instructor TBA</p>
+          <p class="instructor">Francela Leandro &bull; <a href="tel:+50684718682" style="color:var(--orange);">8471.8682</a></p>
           <p>Develop grace, coordination, and body awareness through expressive movement and ballet fundamentals.</p>
           <span class="day-badge">Friday</span>
         </div>
@@ -521,86 +536,79 @@
         <div class="activity-card fade-up">
           <div class="card-icon">&#x265F;&#xFE0F;</div>
           <h4>Ajedrez (Chess)</h4>
-          <p class="instructor">Instructor TBA</p>
+          <p class="instructor">María José Herrera &bull; <a href="tel:+50686521516" style="color:var(--teal-dark);">8652.1516</a></p>
           <p>Designed for all ages and levels — from beginners learning fundamentals to advanced players perfecting strategies.</p>
           <span class="day-badge">Monday</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F52C;</div>
           <h4>Science Lab</h4>
-          <p class="instructor">Maria Jose Alonso</p>
+          <p class="instructor">Maria Jose Alonso &bull; <a href="tel:+50688456612" style="color:var(--teal-dark);">8845.6612</a></p>
           <p>Ignite curiosity through hands-on experiments and fun, interactive science activities.</p>
           <span class="day-badge">Tuesday</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F321;&#xFE0F;</div>
           <h4>Science &amp; Sensory Lab</h4>
-          <p class="instructor">Karla Solis</p>
+          <p class="instructor">Karla Solis &bull; <a href="tel:+50685022294" style="color:var(--teal-dark);">8502.2294</a></p>
           <p>Discover, experiment, and learn — designed to awaken scientific curiosity through sensory exploration and hands-on activities.</p>
           <span class="day-badge">Thursday</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F4BC;</div>
           <h4>BusinessKids</h4>
-          <p class="instructor">Francel Montero</p>
+          <p class="instructor">Francel Montero &bull; <a href="tel:+50661970140" style="color:var(--teal-dark);">6197.0140</a></p>
           <p>Introduction to entrepreneurship and business skills for elementary students in a fun, engaging format.</p>
           <span class="day-badge">Monday &bull; Wednesday</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F4C8;</div>
           <h4>BusinessTeens</h4>
-          <p class="instructor">Francel Montero</p>
+          <p class="instructor">Francel Montero &bull; <a href="tel:+50661970140" style="color:var(--teal-dark);">6197.0140</a></p>
           <p>Advanced entrepreneurship and business concepts designed for middle and high school students.</p>
           <span class="day-badge">Monday</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F373;</div>
           <h4>Cocina (Cooking)</h4>
-          <p class="instructor">Veronica Gross</p>
+          <p class="instructor">Veronica Gross &bull; <a href="tel:+50688775859" style="color:var(--teal-dark);">8877.5859</a></p>
           <p>Kids learn to prepare delicious, healthy recipes while developing basic cooking skills and nutrition awareness.</p>
           <span class="day-badge">Tuesday</span>
         </div>
         <div class="activity-card fade-up">
-          <div class="card-icon">&#x1F4A1;</div>
-          <h4>STEM / STEAM</h4>
-          <p class="instructor">Jaqueline Lizano</p>
-          <p>Weekly 45-minute workshops with fun, interactive projects using simple and recycled materials. For 4th–6th graders.</p>
-          <span class="day-badge">Friday</span>
-        </div>
-        <div class="activity-card fade-up">
           <div class="card-icon">&#x1F4DA;</div>
           <h4>Book Club</h4>
-          <p class="instructor">Laura Portocarrero</p>
+          <p class="instructor">Laura Portocarrero &bull; <a href="tel:+50683020681" style="color:var(--teal-dark);">8302.0681</a></p>
           <p>A community of young readers sharing stories, building literacy, and discovering the joy of books together.</p>
           <span class="day-badge">Monday</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F916;</div>
           <h4>Robotica</h4>
-          <p class="instructor">Julisa Amador &amp; Mariel Rodriguez</p>
+          <p class="instructor">Julisa Amador &amp; Mariel Rodriguez &bull; <a href="tel:+50685786838" style="color:var(--teal-dark);">8578.6838</a></p>
           <p>Explore robotics, coding fundamentals, and hands-on engineering challenges in a collaborative environment.</p>
           <span class="day-badge">Monday &bull; Tuesday</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x26CF;&#xFE0F;</div>
           <h4>Minecraft Education</h4>
-          <p class="instructor">Ana Mariaca</p>
+          <p class="instructor">Ana Mariaca &bull; <a href="tel:+50671377743" style="color:var(--teal-dark);">7137.7743</a></p>
           <p>Learn responsible tech use, teamwork, communication, and scientific curiosity through Minecraft Education Edition.</p>
           <span class="day-badge">Tuesday</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F680;</div>
           <h4>Astronomia y Misiones Espaciales</h4>
-          <p class="instructor">Crosshands Education</p>
+          <p class="instructor">Crosshands Education &bull; <a href="tel:+50663907745" style="color:var(--teal-dark);">6390.7745</a></p>
           <p>Explore space, astronomy, and the wonders of the universe through guided space missions and activities.</p>
           <span class="day-badge">Schedule varies</span>
         </div>
         <div class="activity-card fade-up">
-          <div class="card-icon">&#x1F30D;</div>
-          <h4>The Space Club</h4>
-          <p class="instructor">Instructor TBA</p>
-          <p>A collaborative exploration club for curious minds fascinated by science, space, and discovery.</p>
-          <span class="day-badge">Monday</span>
+          <div class="card-icon">&#x1F91F;</div>
+          <h4>Club de LESCO</h4>
+          <p class="instructor">Luis Diego Chan &bull; <a href="tel:+50684125753" style="color:var(--teal-dark);">8412.5753</a></p>
+          <p>A fun, dynamic space where children learn Costa Rican Sign Language (LESCO) through games, interactive activities, and hands-on participation. Kinder &amp; Prep only.</p>
+          <span class="day-badge">Friday</span>
         </div>
       </div>
     </div>
@@ -618,56 +626,56 @@
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F9D8;</div>
           <h4>Yoga y Manejo de Emociones</h4>
-          <p class="instructor">Fanny Vargas</p>
+          <p class="instructor">Fanny Vargas &bull; <a href="tel:+506" style="color:var(--purple);">Contact directly</a></p>
           <p>Help children find inner balance through conscious movement and practical tools for emotional self-regulation and well-being.</p>
           <span class="day-badge">Tuesday &bull; Thursday</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x26BD;</div>
           <h4>Futbol</h4>
-          <p class="instructor">Jervis Drummond</p>
+          <p class="instructor">Jervis Drummond &bull; <a href="tel:+50685010500" style="color:var(--purple);">8501.0500</a></p>
           <p>Learn and perfect soccer skills under the guidance of a national football great in a fun, active setting.</p>
           <span class="day-badge">Mon &bull; Wed</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F94B;</div>
           <h4>Taekwondo</h4>
-          <p class="instructor">Instructor TBA</p>
+          <p class="instructor">Alexander Fernandez &bull; <a href="tel:+50689563379" style="color:var(--purple);">8956.3379</a></p>
           <p>Develop physical, mental, and emotional skills through this ancient martial art in a safe, positive environment.</p>
           <span class="day-badge">Friday</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F3C0;</div>
           <h4>Basketball</h4>
-          <p class="instructor">Jose Luis Mata</p>
+          <p class="instructor">Jose Luis Mata &bull; <a href="tel:+50683902525" style="color:var(--purple);">8390.2525</a></p>
           <p>For 4th grade and up — develop athletic skills, teamwork, and confidence under an experienced coach.</p>
           <span class="day-badge">Wednesday</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F938;</div>
           <h4>Parkour &amp; Games</h4>
-          <p class="instructor">Instructor TBA</p>
+          <p class="instructor">Raul Solano &bull; <a href="tel:+50671063247" style="color:var(--purple);">7106.3247</a></p>
           <p>Build physical confidence, coordination, and resilience through movement, obstacles, and active play.</p>
           <span class="day-badge">Tue &bull; Thu &bull; Fri</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F3D0;</div>
           <h4>Volleyball</h4>
-          <p class="instructor">Jose Luis Mata</p>
+          <p class="instructor">Jose Luis Mata &bull; <a href="tel:+50683902525" style="color:var(--purple);">8390.2525</a></p>
           <p>For 4th grade and up — develop volleyball skills, physical performance, and teamwork.</p>
           <span class="day-badge">Monday</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1FA70;</div>
           <h4>Capoeira</h4>
-          <p class="instructor">Elian Rodriguez</p>
+          <p class="instructor">Elian Rodriguez &bull; <a href="tel:+50689736816" style="color:var(--purple);">8973.6816</a></p>
           <p>A dynamic blend of martial arts, acrobatics, dance, and music from Brazilian tradition.</p>
           <span class="day-badge">Monday</span>
         </div>
         <div class="activity-card fade-up" style="border-left: 3px solid var(--orange);">
           <div class="card-icon">&#x1F460;</div>
           <h4>Flamenco <span style="font-size:0.65rem;background:var(--orange);color:#fff;padding:2px 8px;border-radius:4px;margin-left:6px;vertical-align:middle;">NEW</span></h4>
-          <p class="instructor">Marijose Sanchez</p>
+          <p class="instructor">Marijose Sanchez &bull; <a href="tel:+50689211479" style="color:var(--purple);">8921.1479</a></p>
           <p>Experience Spanish culture up close! Learn the passionate art of flamenco dance — rhythm, expression, and tradition come alive. For Lower Elementary (1st–3rd grade). &#8353;30,000.</p>
           <span class="day-badge">Thursday &bull; 2:45–3:45pm</span>
         </div>
@@ -704,6 +712,7 @@
           </div>
           <div class="day-col"><h4>Wednesday</h4>
             <div class="sched-item">Handmade Wonders</div>
+            <div class="sched-item new">Punto de Cruz</div>
           </div>
           <div class="day-col"><h4>Thursday</h4>
             <div class="sched-item">Yoga</div>
@@ -713,6 +722,7 @@
             <div class="sched-item">Taekwondo</div>
             <div class="sched-item">Parkour</div>
             <div class="sched-item">Ballet &amp; Exp. Cor.</div>
+            <div class="sched-item new">LESCO</div>
           </div>
         </div>
       </div>
@@ -721,11 +731,10 @@
       <div class="schedule-panel" id="panel-le">
         <div class="schedule-grid">
           <div class="day-col"><h4>Monday</h4>
-            <div class="sched-item new">Capoeira</div>
-            <div class="sched-item">The Space Club</div>
+            <div class="sched-item">Capoeira</div>
             <div class="sched-item">Ajedrez</div>
             <div class="sched-item">Costuritas</div>
-            <div class="sched-item new">Urban Dance</div>
+            <div class="sched-item">Urban Dance</div>
           </div>
           <div class="day-col"><h4>Tuesday</h4>
             <div class="sched-item">Minecraft</div>
@@ -755,14 +764,13 @@
       <div class="schedule-panel" id="panel-ue">
         <div class="schedule-grid">
           <div class="day-col"><h4>Monday</h4>
-            <div class="sched-item new">Capoeira</div>
-            <div class="sched-item">The Space Club</div>
+            <div class="sched-item">Capoeira</div>
             <div class="sched-item">Ajedrez</div>
             <div class="sched-item">Danza Aerea</div>
             <div class="sched-item">Volleyball</div>
             <div class="sched-item">BusinessKids</div>
             <div class="sched-item">Costuritas</div>
-            <div class="sched-item new">Urban Dance</div>
+            <div class="sched-item">Urban Dance</div>
           </div>
           <div class="day-col"><h4>Tuesday</h4>
             <div class="sched-item">Minecraft</div>
@@ -778,7 +786,6 @@
             <div class="sched-item">Jewelry</div>
           </div>
           <div class="day-col"><h4>Friday</h4>
-            <div class="sched-item">STEM</div>
             <div class="sched-item">Taekwondo</div>
           </div>
         </div>
@@ -808,75 +815,29 @@
     </div>
   </section>
 
-  <!-- CONTACT -->
-  <section class="contact" id="contact">
+  <!-- GET IN TOUCH -->
+  <section class="contact-section" id="contact">
     <div class="container">
-      <div class="contact-inner">
-        <div class="fade-up">
-          <span class="section-label">Get in Touch</span>
-          <h2 class="section-title">Afterschool Coordinator</h2>
-          <p class="section-subtitle">Have questions about enrollment, schedules, or activities? Reach out to our coordinator directly.</p>
-          <div class="contact-details">
-            <div class="contact-row">
-              <div class="icon-box">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-              </div>
-              <p><strong style="color:#fff;">Erika Quinones</strong></p>
-            </div>
-            <div class="contact-row">
-              <div class="icon-box">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              </div>
-              <p><a href="mailto:erika@truenorthcr.education">erika@truenorthcr.education</a></p>
-            </div>
-            <div class="contact-row">
-              <div class="icon-box">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
-              </div>
-              <p>WhatsApp: <a href="https://wa.me/50688776655">8877 6655</a></p>
-            </div>
-            <div class="contact-row">
-              <div class="icon-box">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              </div>
-              <p>True North School<br>San Rafael de Escazu, Costa Rica</p>
-            </div>
+      <div class="contact-card fade-up">
+        <span class="section-label" style="color:var(--teal);">Get in Touch</span>
+        <h2 class="section-title" style="color:#fff;">Afterschool Coordinator</h2>
+        <p style="color:rgba(255,255,255,.75); max-width:480px; margin:0 auto 2rem;">Have questions about enrollment, schedules, or activities? Reach out to our coordinator directly.</p>
+        <div class="contact-items">
+          <div class="contact-row">
+            <span class="contact-icon">&#x1F464;</span>
+            <span><strong>Erika Quinones</strong></span>
           </div>
-        </div>
-        <div class="fade-up">
-          <div class="contact-form-card">
-            <h3>Request Information</h3>
-            <form id="contactForm" onsubmit="handleSubmit(event)">
-              <div class="form-row">
-                <div class="form-group">
-                  <label>Parent Name</label>
-                  <input type="text" placeholder="Your name" required>
-                </div>
-                <div class="form-group">
-                  <label>Child's Name</label>
-                  <input type="text" placeholder="Child's name" required>
-                </div>
-              </div>
-              <div class="form-group">
-                <label>Email</label>
-                <input type="email" placeholder="your@email.com" required>
-              </div>
-              <div class="form-group">
-                <label>Age Group</label>
-                <select>
-                  <option value="">Select age group</option>
-                  <option>Early Childhood (Toddler–Prep)</option>
-                  <option>Lower Elementary (1st–3rd)</option>
-                  <option>Upper Elementary (4th–5th)</option>
-                  <option>Middle &amp; High School (6th–11th)</option>
-                </select>
-              </div>
-              <div class="form-group">
-                <label>Message</label>
-                <textarea placeholder="Which activities are you interested in?"></textarea>
-              </div>
-              <button type="submit" class="btn-submit">Send Message</button>
-            </form>
+          <div class="contact-row">
+            <span class="contact-icon">&#x2709;&#xFE0F;</span>
+            <a href="mailto:erika@truenorthcr.education" style="color:var(--teal);">erika@truenorthcr.education</a>
+          </div>
+          <div class="contact-row">
+            <span class="contact-icon">&#x1F4AC;</span>
+            <span>WhatsApp: <a href="https://wa.me/50688776655" style="color:var(--teal);">8877 6655</a></span>
+          </div>
+          <div class="contact-row">
+            <span class="contact-icon">&#x1F4CD;</span>
+            <span>True North School<br>San Rafael de Escazu, Costa Rica</span>
           </div>
         </div>
       </div>
@@ -916,16 +877,6 @@
       document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
       document.getElementById('panel-' + id).classList.add('active');
       event.target.classList.add('active');
-    }
-
-    // Form
-    function handleSubmit(e) {
-      e.preventDefault();
-      const btn = e.target.querySelector('.btn-submit');
-      btn.textContent = 'Thank you! We\'ll be in touch.';
-      btn.style.background = 'var(--teal)';
-      btn.disabled = true;
-      setTimeout(() => { btn.textContent = 'Send Message'; btn.style.background = ''; btn.disabled = false; e.target.reset(); }, 3000);
     }
 
     // Smooth scroll
