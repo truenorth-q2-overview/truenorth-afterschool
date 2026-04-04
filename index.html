@@ -222,6 +222,11 @@
     }
     .cat-arts .activity-card .card-icon { background: var(--orange-light); }
     .cat-arts .activity-card .day-badge { background: var(--orange-light); color: var(--orange); }
+    .activity-card .price-badge {
+      display: inline-block; font-size: 0.7rem; font-weight: 700;
+      padding: 3px 10px; border-radius: 100px; margin-top: 6px; margin-left: 6px;
+      background: rgba(0,0,0,0.06); color: var(--text-light);
+    }
     .cat-arts .activity-card:hover { border-bottom: 3px solid var(--orange); }
     .cat-academic .activity-card .card-icon { background: var(--teal-light); }
     .cat-academic .activity-card .day-badge { background: var(--teal-light); color: var(--teal-dark); }
@@ -469,56 +474,63 @@
           <h4>Urban Dance</h4>
           <p class="instructor">Alex Lexks Salazar &bull; <a href="tel:+50671100608" style="color:var(--orange);">7110.0608</a></p>
           <p>Express yourself through contemporary urban dance styles in an energetic, fun environment.</p>
-          <span class="day-badge">Monday</span>
+          <span class="day-badge">Monday</span><span class="price-badge">₡25,000</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1FA70;</div>
           <h4>Danza Aerea</h4>
           <p class="instructor">Nicole Carvajal &bull; <a href="tel:+50687829715" style="color:var(--orange);">8782.9715</a></p>
           <p>Discover the magic of aerial dance — combining strength, flexibility, and artistic expression on aerial silks.</p>
-          <span class="day-badge">Tue &bull; Wed &bull; Thu</span>
+          <span class="day-badge">Tue &bull; Wed &bull; Thu &bull; Mon</span><span class="price-badge">₡26,000</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x2764;&#xFE0F;</div>
           <h4>Handmade Wonders</h4>
           <p class="instructor">Katherine Alfaro &bull; <a href="tel:+50687710787" style="color:var(--orange);">8771.0787</a></p>
           <p>Practice fine motor skills and creativity by making handmade items for the home — ornaments, crafts, and more.</p>
-          <span class="day-badge">Wednesday</span>
+          <span class="day-badge">Wednesday</span><span class="price-badge">₡25,000</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F3FA;</div>
           <h4>Little Potters</h4>
           <p class="instructor">Hillary Castillo &bull; <a href="tel:+50684444832" style="color:var(--orange);">8444.4832</a></p>
           <p>Sculpt, mold, and create with clay in a hands-on pottery workshop for young artists.</p>
-          <span class="day-badge">Wednesday</span>
+          <span class="day-badge">Wednesday</span><span class="price-badge">₡25,000</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F48D;</div>
           <h4>Jewelry &amp; Sensory Lab</h4>
-          <p class="instructor">Genesis Alvarado &bull; <a href="tel:+50671966167" style="color:var(--orange);">7196.6167</a></p>
+          <p class="instructor">Genésis Alvarado &bull; <a href="tel:+50671966167" style="color:var(--orange);">7196.6167</a></p>
           <p>Awaken creativity through personalized jewelry making and sensory exploration with unique materials and textures.</p>
-          <span class="day-badge">Thursday</span>
+          <span class="day-badge">Thursday</span><span class="price-badge">₡28,000</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F9F5;</div>
           <h4>Costuritas</h4>
           <p class="instructor">Viviana Magaña &bull; <a href="tel:+50683149051" style="color:var(--orange);">8314.9051</a></p>
           <p>Sewing with love — learn basic stitching, embroidery, and textile crafts in a nurturing creative space.</p>
-          <span class="day-badge">Monday</span>
+          <span class="day-badge">Monday</span><span class="price-badge">₡25,000</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F9F6;</div>
           <h4>Club de Punto de Cruz</h4>
           <p class="instructor">Ana Laura &bull; <a href="tel:+50686405757" style="color:var(--orange);">8640.5757</a></p>
           <p>A creative space where children learn cross-stitch, colorful designs, concentration, and fine motor skills through playful needlework. Kinder &amp; Prep only.</p>
-          <span class="day-badge">Wednesday</span>
+          <span class="day-badge">Wednesday</span><span class="price-badge">₡25,000</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1FA70;</div>
           <h4>Expresion Corporal &amp; Ballet</h4>
           <p class="instructor">Francela Leandro &bull; <a href="tel:+50684718682" style="color:var(--orange);">8471.8682</a></p>
           <p>Develop grace, coordination, and body awareness through expressive movement and ballet fundamentals.</p>
-          <span class="day-badge">Friday</span>
+          <span class="day-badge">Friday</span><span class="price-badge">₡25,000</span>
+        </div>
+        <div class="activity-card fade-up">
+          <div class="card-icon">&#x1F3A8;</div>
+          <h4>Art2Go</h4>
+          <p class="instructor">Elsa Cotter &bull; <a href="tel:+50683820050" style="color:var(--orange);">8382.0050</a></p>
+          <p>A space to explore the language of art through mixed media projects. Grades 1–5.</p>
+          <span class="day-badge">Thursday</span><span class="price-badge">₡25,000</span>
         </div>
       </div>
     </div>
@@ -538,68 +550,68 @@
           <h4>Ajedrez (Chess)</h4>
           <p class="instructor">María José Herrera &bull; <a href="tel:+50686521516" style="color:var(--teal-dark);">8652.1516</a></p>
           <p>Designed for all ages and levels — from beginners learning fundamentals to advanced players perfecting strategies.</p>
-          <span class="day-badge">Monday</span>
+          <span class="day-badge">Monday</span><span class="price-badge">₡25,000</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F52C;</div>
           <h4>Science Lab</h4>
           <p class="instructor">Maria Jose Alonso &bull; <a href="tel:+50688456612" style="color:var(--teal-dark);">8845.6612</a></p>
           <p>Ignite curiosity through hands-on experiments and fun, interactive science activities.</p>
-          <span class="day-badge">Tuesday</span>
+          <span class="day-badge">Tuesday</span><span class="price-badge">₡25,000</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F321;&#xFE0F;</div>
           <h4>Science &amp; Sensory Lab</h4>
           <p class="instructor">Karla Solis &bull; <a href="tel:+50685022294" style="color:var(--teal-dark);">8502.2294</a></p>
           <p>Discover, experiment, and learn — designed to awaken scientific curiosity through sensory exploration and hands-on activities.</p>
-          <span class="day-badge">Thursday</span>
+          <span class="day-badge">Thursday</span><span class="price-badge">₡25,000</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F4BC;</div>
           <h4>BusinessKids</h4>
           <p class="instructor">Francel Montero &bull; <a href="tel:+50661970140" style="color:var(--teal-dark);">6197.0140</a></p>
           <p>Introduction to entrepreneurship and business skills for elementary students in a fun, engaging format.</p>
-          <span class="day-badge">Monday &bull; Wednesday</span>
+          <span class="day-badge">Monday &bull; Wednesday</span><span class="price-badge">₡27,500</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F4C8;</div>
           <h4>BusinessTeens</h4>
           <p class="instructor">Francel Montero &bull; <a href="tel:+50661970140" style="color:var(--teal-dark);">6197.0140</a></p>
           <p>Advanced entrepreneurship and business concepts designed for middle and high school students.</p>
-          <span class="day-badge">Monday</span>
+          <span class="day-badge">Monday</span><span class="price-badge">₡27,500</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F373;</div>
           <h4>Cocina (Cooking)</h4>
           <p class="instructor">Veronica Gross &bull; <a href="tel:+50688775859" style="color:var(--teal-dark);">8877.5859</a></p>
           <p>Kids learn to prepare delicious, healthy recipes while developing basic cooking skills and nutrition awareness.</p>
-          <span class="day-badge">Tuesday</span>
+          <span class="day-badge">Tuesday</span><span class="price-badge">₡25,000</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F4DA;</div>
           <h4>Book Club</h4>
           <p class="instructor">Laura Portocarrero &bull; <a href="tel:+50683020681" style="color:var(--teal-dark);">8302.0681</a></p>
           <p>A community of young readers sharing stories, building literacy, and discovering the joy of books together.</p>
-          <span class="day-badge">Monday</span>
+          <span class="day-badge">Monday</span><span class="price-badge">₡25,000</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F916;</div>
           <h4>Robotica</h4>
-          <p class="instructor">Julisa Amador &amp; Mariel Rodriguez &bull; <a href="tel:+50685786838" style="color:var(--teal-dark);">8578.6838</a></p>
-          <p>Explore robotics, coding fundamentals, and hands-on engineering challenges in a collaborative environment.</p>
-          <span class="day-badge">Monday &bull; Tuesday</span>
+          <p class="instructor">Julisa Amador &amp; Mariel Rodriguez &bull; <a href="tel:+50685786838" style="color:var(--teal-dark);">8578.6838</a> · <a href="tel:+50672590370" style="color:var(--teal-dark);">7259.0370</a></p>
+          <p>Explore robotics, coding fundamentals, and hands-on engineering challenges in a collaborative environment. Julisa teaches Toddler, PreK, and Kinder on Monday; Mariel teaches Prep on Tuesday.</p>
+          <span class="day-badge">Monday &bull; Tuesday</span><span class="price-badge">₡35,000</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x26CF;&#xFE0F;</div>
           <h4>Minecraft Education</h4>
           <p class="instructor">Ana Mariaca &bull; <a href="tel:+50671377743" style="color:var(--teal-dark);">7137.7743</a></p>
           <p>Learn responsible tech use, teamwork, communication, and scientific curiosity through Minecraft Education Edition.</p>
-          <span class="day-badge">Tuesday</span>
+          <span class="day-badge">Tuesday</span><span class="price-badge">₡30,000</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F680;</div>
           <h4>Astronomia y Misiones Espaciales</h4>
-          <p class="instructor">Crosshands Education &bull; <a href="tel:+50663907745" style="color:var(--teal-dark);">6390.7745</a></p>
+          <p class="instructor">Crosslands Education &bull; <a href="tel:+50663907745" style="color:var(--teal-dark);">6390.7745</a></p>
           <p>Explore space, astronomy, and the wonders of the universe through guided space missions and activities.</p>
           <span class="day-badge">Schedule varies</span>
         </div>
@@ -608,7 +620,7 @@
           <h4>Club de LESCO</h4>
           <p class="instructor">Luis Diego Chan &bull; <a href="tel:+50684125753" style="color:var(--teal-dark);">8412.5753</a></p>
           <p>A fun, dynamic space where children learn Costa Rican Sign Language (LESCO) through games, interactive activities, and hands-on participation. Kinder &amp; Prep only.</p>
-          <span class="day-badge">Friday</span>
+          <span class="day-badge">Friday</span><span class="price-badge">₡22,000</span>
         </div>
       </div>
     </div>
@@ -626,58 +638,58 @@
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F9D8;</div>
           <h4>Yoga y Manejo de Emociones</h4>
-          <p class="instructor">Fanny Vargas &bull; <a href="tel:+506" style="color:var(--purple);">Contact directly</a></p>
+          <p class="instructor">Fanny Vargas &bull; <a href="tel:+50688978458" style="color:var(--purple);">8897.8458</a></p>
           <p>Help children find inner balance through conscious movement and practical tools for emotional self-regulation and well-being.</p>
-          <span class="day-badge">Tuesday &bull; Thursday</span>
+          <span class="day-badge">Tue &bull; Wed &bull; Thu</span><span class="price-badge">₡25,000</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x26BD;</div>
           <h4>Futbol</h4>
           <p class="instructor">Jervis Drummond &bull; <a href="tel:+50685010500" style="color:var(--purple);">8501.0500</a></p>
-          <p>Learn and perfect soccer skills under the guidance of a national football great in a fun, active setting.</p>
-          <span class="day-badge">Mon &bull; Wed</span>
+          <p>Learn and perfect soccer skills under the guidance of a national football great in a fun, active setting. EC: Mon ₡22,000. LE/UE: Wed ₡30,000.</p>
+          <span class="day-badge">Mon &bull; Wed</span><span class="price-badge">from ₡22,000</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F94B;</div>
           <h4>Taekwondo</h4>
           <p class="instructor">Alexander Fernandez &bull; <a href="tel:+50689563379" style="color:var(--purple);">8956.3379</a></p>
           <p>Develop physical, mental, and emotional skills through this ancient martial art in a safe, positive environment.</p>
-          <span class="day-badge">Friday</span>
+          <span class="day-badge">Friday</span><span class="price-badge">₡25,000</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F3C0;</div>
           <h4>Basketball</h4>
           <p class="instructor">Jose Luis Mata &bull; <a href="tel:+50683902525" style="color:var(--purple);">8390.2525</a></p>
           <p>For 4th grade and up — develop athletic skills, teamwork, and confidence under an experienced coach.</p>
-          <span class="day-badge">Wednesday</span>
+          <span class="day-badge">Wednesday</span><span class="price-badge">₡30,000</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F938;</div>
           <h4>Parkour &amp; Games</h4>
           <p class="instructor">Raul Solano &bull; <a href="tel:+50671063247" style="color:var(--purple);">7106.3247</a></p>
           <p>Build physical confidence, coordination, and resilience through movement, obstacles, and active play.</p>
-          <span class="day-badge">Tue &bull; Thu &bull; Fri</span>
+          <span class="day-badge">Wed &bull; Thu &bull; Fri</span><span class="price-badge">₡25,000</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1F3D0;</div>
           <h4>Volleyball</h4>
           <p class="instructor">Jose Luis Mata &bull; <a href="tel:+50683902525" style="color:var(--purple);">8390.2525</a></p>
           <p>For 4th grade and up — develop volleyball skills, physical performance, and teamwork.</p>
-          <span class="day-badge">Monday</span>
+          <span class="day-badge">Monday</span><span class="price-badge">₡25,000</span>
         </div>
         <div class="activity-card fade-up">
           <div class="card-icon">&#x1FA70;</div>
           <h4>Capoeira</h4>
           <p class="instructor">Elian Rodriguez &bull; <a href="tel:+50689736816" style="color:var(--purple);">8973.6816</a></p>
           <p>A dynamic blend of martial arts, acrobatics, dance, and music from Brazilian tradition.</p>
-          <span class="day-badge">Monday</span>
+          <span class="day-badge">Monday</span><span class="price-badge">₡25,000</span>
         </div>
         <div class="activity-card fade-up" style="border-left: 3px solid var(--orange);">
           <div class="card-icon">&#x1F460;</div>
           <h4>Flamenco <span style="font-size:0.65rem;background:var(--orange);color:#fff;padding:2px 8px;border-radius:4px;margin-left:6px;vertical-align:middle;">NEW</span></h4>
-          <p class="instructor">Marijose Sanchez &bull; <a href="tel:+50689211479" style="color:var(--purple);">8921.1479</a></p>
-          <p>Experience Spanish culture up close! Learn the passionate art of flamenco dance — rhythm, expression, and tradition come alive. For Lower Elementary (1st–3rd grade). &#8353;30,000.</p>
-          <span class="day-badge">Thursday &bull; 2:45–3:45pm</span>
+          <p class="instructor">Marijose Sánchez &bull; <a href="tel:+50689211479" style="color:var(--purple);">8921.1479</a></p>
+          <p>Experience Spanish culture up close! Learn the passionate art of flamenco dance — rhythm, expression, and tradition come alive. For Lower Elementary (1st–3rd grade).</p>
+          <span class="day-badge">Thursday</span><span class="price-badge">₡30,000</span>
         </div>
       </div>
     </div>
@@ -703,26 +715,27 @@
         <div class="schedule-grid">
           <div class="day-col"><h4>Monday</h4>
             <div class="sched-item">Book Club</div>
-            <div class="sched-item">Futbol</div>
-            <div class="sched-item">Robotica</div>
+            <div class="sched-item">Fútbol</div>
+            <div class="sched-item">Robótica</div>
           </div>
           <div class="day-col"><h4>Tuesday</h4>
-            <div class="sched-item">Danza Aerea</div>
+            <div class="sched-item">Danza Aérea</div>
             <div class="sched-item">Cocina</div>
+            <div class="sched-item">Robótica</div>
           </div>
           <div class="day-col"><h4>Wednesday</h4>
             <div class="sched-item">Handmade Wonders</div>
-            <div class="sched-item new">Punto de Cruz</div>
+            <div class="sched-item new">Club de Punto de Cruz</div>
           </div>
           <div class="day-col"><h4>Thursday</h4>
-            <div class="sched-item">Yoga</div>
-            <div class="sched-item">Science</div>
+            <div class="sched-item">Yoga y Manejo de Emociones</div>
+            <div class="sched-item">Science &amp; Sensory Lab</div>
           </div>
           <div class="day-col"><h4>Friday</h4>
             <div class="sched-item">Taekwondo</div>
-            <div class="sched-item">Parkour</div>
+            <div class="sched-item">Parkour &amp; Games</div>
             <div class="sched-item">Ballet &amp; Exp. Cor.</div>
-            <div class="sched-item new">LESCO</div>
+            <div class="sched-item new">Club de LESCO</div>
           </div>
         </div>
       </div>
@@ -737,21 +750,22 @@
             <div class="sched-item">Urban Dance</div>
           </div>
           <div class="day-col"><h4>Tuesday</h4>
-            <div class="sched-item">Minecraft</div>
-            <div class="sched-item">Yoga</div>
+            <div class="sched-item">Minecraft Education</div>
+            <div class="sched-item">Yoga y Manejo de Emociones</div>
             <div class="sched-item">Science Lab</div>
-            <div class="sched-item">Parkour</div>
           </div>
           <div class="day-col"><h4>Wednesday</h4>
-            <div class="sched-item">Danza Aerea</div>
+            <div class="sched-item">Danza Aérea</div>
             <div class="sched-item">Little Potters</div>
             <div class="sched-item">BusinessKids</div>
-            <div class="sched-item">Futbol</div>
+            <div class="sched-item">Fútbol</div>
+            <div class="sched-item">Parkour &amp; Games</div>
           </div>
           <div class="day-col"><h4>Thursday</h4>
-            <div class="sched-item">Danza Aerea</div>
-            <div class="sched-item">Jewelry</div>
+            <div class="sched-item">Danza Aérea</div>
+            <div class="sched-item">Jewelry &amp; Sensory Lab</div>
             <div class="sched-item new">Flamenco</div>
+            <div class="sched-item new">Art2Go</div>
           </div>
           <div class="day-col"><h4>Friday</h4>
             <div class="sched-item">Taekwondo</div>
@@ -766,24 +780,25 @@
           <div class="day-col"><h4>Monday</h4>
             <div class="sched-item">Capoeira</div>
             <div class="sched-item">Ajedrez</div>
-            <div class="sched-item">Danza Aerea</div>
-            <div class="sched-item">Volleyball</div>
+            <div class="sched-item">Danza Aérea</div>
             <div class="sched-item">BusinessKids</div>
             <div class="sched-item">Costuritas</div>
             <div class="sched-item">Urban Dance</div>
           </div>
           <div class="day-col"><h4>Tuesday</h4>
-            <div class="sched-item">Minecraft</div>
-            <div class="sched-item">Yoga</div>
+            <div class="sched-item">Minecraft Education</div>
             <div class="sched-item">Science Lab</div>
           </div>
           <div class="day-col"><h4>Wednesday</h4>
-            <div class="sched-item">Futbol</div>
+            <div class="sched-item">Fútbol</div>
             <div class="sched-item">Little Potters</div>
             <div class="sched-item">Basketball</div>
+            <div class="sched-item">Yoga y Manejo de Emociones</div>
           </div>
           <div class="day-col"><h4>Thursday</h4>
-            <div class="sched-item">Jewelry</div>
+            <div class="sched-item">Jewelry &amp; Sensory Lab</div>
+            <div class="sched-item new">Art2Go</div>
+            <div class="sched-item">Parkour &amp; Games</div>
           </div>
           <div class="day-col"><h4>Friday</h4>
             <div class="sched-item">Taekwondo</div>
@@ -798,14 +813,8 @@
             <div class="sched-item">BusinessTeens</div>
             <div class="sched-item">Volleyball</div>
           </div>
-          <div class="day-col"><h4>Tuesday</h4>
-            <div class="sched-item">Futbol</div>
-          </div>
           <div class="day-col"><h4>Wednesday</h4>
             <div class="sched-item">Basketball</div>
-          </div>
-          <div class="day-col"><h4>Thursday</h4>
-            <div class="sched-item">&mdash;</div>
           </div>
           <div class="day-col"><h4>Friday</h4>
             <div class="sched-item">Taekwondo</div>
